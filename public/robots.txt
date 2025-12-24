@@ -1,0 +1,224 @@
+#  ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+#  ┃  Robots & Agent policy for Amy's Store E-commerce                    ┃
+#  ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
+#  ┃  STRICT POLICY: Only legitimate search engines & social media        ┃
+#  ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+User-agent: *
+Disallow: /my-account
+Disallow: /my-account/
+Disallow: /login
+Disallow: /login/
+
+Disallow: /cart
+Disallow: /cart/
+Disallow: /checkout
+Disallow: /checkout/
+
+Disallow: /orders
+Disallow: /orders/
+Disallow: /payment
+Disallow: /payment/
+
+Disallow: /api/
+Disallow: /api/*
+
+Disallow: /demo2
+Disallow: /demo2/
+Disallow: /ansh/
+Disallow: /ansh/*
+
+Disallow: /collections/
+Crawl-delay: 5
+
+Disallow: /*?*sort=*
+Disallow: /*?*filter=*
+Disallow: /*?*search=*
+Disallow: /*/*?*sort=*
+Disallow: /*/*?*filter=*
+
+Disallow: /_next/
+Disallow: /_next/*
+Disallow: /*?*__nextjs*
+
+Disallow: /*.json
+Disallow: /*_buildManifest.js
+Disallow: /*_ssgManifest.js
+
+Disallow: /*.js
+Disallow: /*.ts
+Disallow: /*.tsx
+Disallow: /src/
+Disallow: /components/
+
+# ━━━ ALLOWED: LEGITIMATE SEARCH ENGINES ━━━
+User-agent: Googlebot
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /my-account/
+Disallow: /orders/
+Disallow: /payment/
+Disallow: /api/
+Disallow: /login/
+Disallow: /ansh/
+Disallow: /demo2/
+Crawl-delay: 1
+Sitemap: https://store.amyverse.in/sitemap.xml
+
+User-agent: Bingbot
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /my-account/
+Disallow: /orders/
+Disallow: /payment/
+Disallow: /api/
+Disallow: /login/
+Disallow: /ansh/
+Disallow: /demo2/
+Crawl-delay: 2
+
+User-agent: Slurp
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /my-account/
+Disallow: /orders/
+Disallow: /payment/
+Disallow: /api/
+Disallow: /login/
+Disallow: /ansh/
+Disallow: /demo2/
+Crawl-delay: 3
+
+# ━━━ ALLOWED: SOCIAL MEDIA PLATFORMS ━━━
+User-agent: facebookexternalhit
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /my-account/
+Disallow: /orders/
+Disallow: /payment/
+Disallow: /api/
+Disallow: /login/
+Crawl-delay: 1
+
+User-agent: Twitterbot
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /my-account/
+Disallow: /orders/
+Disallow: /payment/
+Disallow: /api/
+Disallow: /login/
+Crawl-delay: 1
+
+User-agent: LinkedInBot
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /my-account/
+Disallow: /orders/
+Disallow: /payment/
+Disallow: /api/
+Disallow: /login/
+Crawl-delay: 2
+
+User-agent: Pinterest
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /my-account/
+Disallow: /orders/
+Disallow: /payment/
+Disallow: /api/
+Disallow: /login/
+Crawl-delay: 1
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: AhrefsSiteAudit
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: MauiBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+User-agent: DataForSeoBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+User-agent: YandexBot
+Disallow: /
+
+User-agent: Baiduspider
+Disallow: /
+
+User-agent: Sogou
+Disallow: /
+
+User-agent: 360Spider
+Disallow: /
+
+User-agent: Nutch
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: BrandVerity
+Disallow: /
+
+User-agent: OpportunityBot
+Disallow: /
+
+User-agent: Traackr
+Disallow: /
+
+User-agent: BrandMonitor
+Disallow: /
+
+User-agent: CopyrightAgent
+Disallow: /
+
+User-agent: IPWatchdog
+Disallow: /
+
+# Generic aggressive patterns
+User-agent: *Bot
+Disallow: /collections/
+
+User-agent: *Spider
+Disallow: /collections/
+
+User-agent: *Crawler
+Disallow: /collections/
+
+User-agent: *Scraper
+Disallow: /
+
+Sitemap: https://store.amyverse.in/sitemap.xml

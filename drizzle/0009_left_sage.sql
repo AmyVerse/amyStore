@@ -1,0 +1,1 @@
+ALTER TABLE "cart_items" ADD CONSTRAINT "cart_user_product_unique" UNIQUE("user_id","product_id","product_color_id","product_color_size_id");
